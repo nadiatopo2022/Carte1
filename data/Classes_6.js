@@ -1,0 +1,1 @@
+var json_Classes_6 = {"type":"FeatureCollection","name":"Classes_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Commune":"M'tioua","X":576244.3,"Y":5068608.0,"Estimation":3000000.0,"fiche__tec":null},"geometry":{"type":"Point","coordinates":[-4.561664188641927,35.159815786849961]}}]}
